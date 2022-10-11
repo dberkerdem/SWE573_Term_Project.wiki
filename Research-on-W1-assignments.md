@@ -43,22 +43,22 @@ See the cheat sheet below for further details.
 ```
 [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page)```  is free and open knowledge base for the storage of Wikimedia projects such as Wikipedia. Not only humans but also machines can view and manipulate the data. Furthermore, it is available under CCO 1.0 License. ```
 
-# Python API
+## Python API
 [Wikibase Integrator](https://github.com/LeMyst/WikibaseIntegrator) is a tool for reading and writing to Wikibase with the APIs.
 
-# Installation
+### Installation
 ```
 python -m pip install --pre wikibaseintegrator
 ```
 
-# Login Object
+### Login Object
 ```
 from wikibaseintegrator import wibi_login
 
 
 login_instance = wbi_login.Login(user='<bot user name>', pwd='<bot password>')
 ```
-# Execute SPARQL queries
+### Execute SPARQL queries
 ```
 from wikibaseintegrator import wibi_core
 
