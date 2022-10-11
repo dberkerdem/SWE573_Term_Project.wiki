@@ -8,5 +8,5 @@ Welcome to the SWE573_Term_Project wiki!
 |Done  |   Document what you have learned by creating a research section of your GitHub repository.
 
 # Week 2
-[Go to W1 Research](Research on W1 assignments)
+[Go to W1 Research|Research on W1 assignments]
 # Week 3
