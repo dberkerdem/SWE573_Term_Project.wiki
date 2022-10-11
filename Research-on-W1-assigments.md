@@ -1,6 +1,6 @@
 # Git VCS
-```
-As a part of Agile Software Development, [git](https://git-scm.com/) is a highly popular, free and open source version control system. While developing software with team, it is possible for developers to work on same code pieces simultaneously; which means that while building new features, using same code blocks may generate conflicts that prevents features to run. To eradicate this problem, developers create different branches for different features and they find an environment to review the each other's code. Then, the new features merge into the main branch and if there is a conflict between codes, the system warns about the conflicts. Furthermore, git enables to log changes and create versions with tags, which means that developers revert back to  old versions and commits via git. ```
+``
+As a part of Agile Software Development, [git](https://git-scm.com/) is a highly popular, free and open source version control system. While developing software with team, it is possible for developers to work on same code pieces simultaneously; which means that while building new features, using same code blocks may generate conflicts that prevents features to run. To eradicate this problem, developers create different branches for different features and they find an environment to review the each other's code. Then, the new features merge into the main branch and if there is a conflict between codes, the system warns about the conflicts. Furthermore, git enables to log changes and create versions with tags, which means that developers revert back to  old versions and commits via git. ``
 
 # Configuration of Git
 - Set a name that is identifiable for credit when review version history
@@ -37,4 +37,4 @@ git commit -m "<Message>"
 git push <alias> <branch>
 ```
 See the cheat sheet below for further details.
-[Cheat Sheet] (https://education.github.com/git-cheat-sheet-education.pdf)
+[Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf)
