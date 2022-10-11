@@ -41,9 +41,8 @@ git push <alias> <branch>
 See the cheat sheet below for further details.
 [Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf) 
 # Wikidata
-```
-```
-[Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page)```  is free and open knowledge base for the storage of Wikimedia projects such as Wikipedia. Not only humans but also machines can view and manipulate the data. Furthermore, it is available under CCO 1.0 License. ```
+
+[Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) is free and open knowledge base for the storage of Wikimedia projects such as Wikipedia. Not only humans but also machines can view and manipulate the data. Furthermore, it is available under CCO 1.0 License. 
 
 ## Python API
 [Wikibase Integrator](https://github.com/LeMyst/WikibaseIntegrator) is a tool for reading and writing to Wikibase with the APIs.
