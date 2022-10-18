@@ -2,6 +2,15 @@
 In this App, users can accumulate information from different resources in order to organize it, tag it and share it with other people.
 
 # User Scenarios
+- As a user, I want to access the app through browser.
+- As a user, I want to search content by topic.
+- As a user, I want to search content by keyword.
+- As a user, I want to sign up with third party applications. (Google and Facebook)
+- As a user, I want to sign up with email adress.
+- As a user, I want to sign in with email adress.
+- As a user, I want to sign in with third party applications. (Google and Facebook)
+- As a user, I want to follow other users.
+- As a product owner, I want to capture insights about contents in social media platforms. (Reddit and Twitter)
 
 # Requirements
 - The App shall be deployed on AWS.
