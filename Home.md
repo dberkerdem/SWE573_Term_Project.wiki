@@ -13,4 +13,4 @@ Welcome to the SWE573_Term_Project wiki!
 
 **[[Go to W1 Research|Research on W1 assignments]]**
 
-**[[Go to W2 Research|User Scenarios, Requirements and Elicitation question about the App.]]**
+**[[Go to W2 Assignments|User Scenarios, Requirements and Elicitation question about the App.]]**
