@@ -15,4 +15,4 @@ Welcome to the SWE573_Term_Project wiki!
 
 **[[Go to W2 Assignments|User Scenarios, Requirements and Elicitation question about the App.]]**
 
-**[[Go to W3 Assignments|Contextual Mockup Contents.]]**
+**[[Go to W3 Assignments|Contextual Mockups]]**
