@@ -1,2 +1,3 @@
-![Homepage](https://user-images.githubusercontent.com/72249178/197834858-5add4203-f441-45a2-96ae-94b5eba24754.jpeg)
-![Profilepage](https://user-images.githubusercontent.com/72249178/197834889-9761f6f6-3917-4ae0-9698-fddb04f04220.jpeg)
+
+![Homepage](https://user-images.githubusercontent.com/72249178/197846443-c391a58f-5064-45d2-bf3f-eef6c2ec5d19.png)
+![Profilepage](https://user-images.githubusercontent.com/72249178/197846449-3f2a8031-b221-4ac9-bb19-9cb0b2b7fb33.png)
