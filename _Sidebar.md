@@ -1,4 +1,4 @@
-# WIKI
+# LinkMe Wiki
 * [Home](https://github.com/dberkerdem/SWE573_Term_Project/wiki)
 * [Fundamentals about GIT and Wikidata](https://github.com/dberkerdem/SWE573_Term_Project/wiki/Research-on-W1-assignments)
   * [About GIT VSC](https://github.com/dberkerdem/SWE573_Term_Project/wiki/Research-on-W1-assignments#git-vcs)
