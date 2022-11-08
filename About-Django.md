@@ -1,0 +1,1 @@
+This page contains the insights about the lessons-learned of the author while creating LinkMe application.
