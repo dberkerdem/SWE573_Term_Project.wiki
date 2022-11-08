@@ -1,15 +1,17 @@
 # About the App
-In this App, users can accumulate information from different resources in order to organize it, tag it and share it with other people.
-
+LinkMe is a web based note-taking and posting application. Users can accumulate information from different resources in order to organize it, tag it and share it with other people. Moreover, users users can browse through spaces or tags to discover contents in a specific area.
+# Terminology
+**Post**: Post is the smallest part which contains subject and willing to share substance and created date. Moreover, it can include labels, comments, links.\
+**Label**: label means that keywords. Each post can contain more than 1 label.\
+**Subject**: subject is the main topic of the post. One post can have only one subject. \
+**User**: User is who has an account on the system.
 # User Scenarios
 Amy is working as an Data Scientist in a tech company that builds AI Product solutions in computer vision. Amy frequently come across with usefull contents for his job while browsing through social media. Amy needs a notetaking space to keep these contents organized. Moreover, Amy wants to share these organized contents with her peers and would like to access her peers' content recommendations from one place.
 
 # Requirements
-- The App shall be deployed on AWS.
-- The App shall be developed by Django framework.
-- The App shall have a cold storage database.
-- The App shall have a NoSQL database.
-- The App shall have hot storage database.
+## Functional Requirements
+- Users shall have unique email addresses.
+- Users shall have unique usernames.
 - The system shall support searching by keyword.
 - The system shall support searching by topic.
 - The system shall support labelling on contents.
@@ -25,7 +27,7 @@ Amy is working as an Data Scientist in a tech company that builds AI Product sol
 - When user enters a topic, the system shall list all related content from social media.
 - Users shall be able to sign in with third party applications. (Google and Facebook)
 - Users shall be able to sign in with email address.
-- Users shall have unique usernames.
+
 - The App should be in English.
 
 # Elicitation Questions
@@ -44,3 +46,8 @@ Amy is working as an Data Scientist in a tech company that builds AI Product sol
 - Can users within the App follow each other?
 - Can users specify the social media platforms to gather content?
 - Can users share the content of interest directly from other Applications? 
+## Non-Functional Requirements
+- The App shall be deployed on AWS.
+- The App shall be developed by Django framework.
+- The App shall have a cold storage database.
+- The App shall have a Postgre database.
