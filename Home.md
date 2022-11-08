@@ -1,4 +1,3 @@
-:toc:
 # Welcome
 Welcome to the SWE573_Term_Project wiki!
 ## About LinkMe
