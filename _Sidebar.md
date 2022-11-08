@@ -6,7 +6,7 @@
 * [Lessons Learned on Django](https://github.com/dberkerdem/SWE573_Term_Project/wiki/About-Django)
 * [Scenario, Requirements and Elicitation](https://github.com/dberkerdem/SWE573_Term_Project/wiki/User-Scenarios%2C-Requirements-and-Elicitation-question-about-the-App.)
   * [About the App](https://github.com/dberkerdem/SWE573_Term_Project/wiki/User-Scenarios,-Requirements-and-Elicitation-question-about-the-App.#about-the-app)
-  * [UserScenarios](https://github.com/dberkerdem/SWE573_Term_Project/wiki/User-Scenarios,-Requirements-and-Elicitation-question-about-the-App.#user-scenarios)
+  * [User Scenarios](https://github.com/dberkerdem/SWE573_Term_Project/wiki/User-Scenarios,-Requirements-and-Elicitation-question-about-the-App.#user-scenarios)
   * [Requirements](https://github.com/dberkerdem/SWE573_Term_Project/wiki/User-Scenarios,-Requirements-and-Elicitation-question-about-the-App.#requirements)
   * [Elicitation Questions](https://github.com/dberkerdem/SWE573_Term_Project/wiki/User-Scenarios,-Requirements-and-Elicitation-question-about-the-App.#elicitation-questions)
 * [Contextual Mockups](https://github.com/dberkerdem/SWE573_Term_Project/wiki/Contextual-Mockups)
