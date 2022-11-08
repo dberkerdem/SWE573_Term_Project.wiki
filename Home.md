@@ -1,6 +1,8 @@
 # Welcome
 Welcome to the SWE573_Term_Project wiki!
-
+## About LinkMe
+Link
+## Weekly Efforts
 |Week| Assignment| Duration|
 |-----|--------|---------|
 |1| Study git as a version management system.| 1h|
@@ -10,6 +12,13 @@ Welcome to the SWE573_Term_Project wiki!
 |2| Create a list of Requirements for the App.| 1h|
 |2| Create a list of Elicitation questions for the App.| 1h|
 |3| Create a high level contextual mockups.| 1h|
+|4| Learn about Django framework.| 6h|
+|4| Creating sign-up, sign-in and log-out features for web app.| 3h|
+|4| Improvements on Mockups.| 1h|
+|4| Improvements on requirements.| 1h|
+|4| Improvements on Wiki page.| 1h|
+
+
 
 **[[Go to W1 Research|Research on W1 assignments]]**
 
