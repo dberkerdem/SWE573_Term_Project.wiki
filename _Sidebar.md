@@ -11,6 +11,7 @@
   * [Requirements](https://github.com/dberkerdem/SWE573_Term_Project/wiki/User-Scenarios,-Requirements-and-Elicitation-question-about-the-App.#requirements)
   * [Elicitation Questions](https://github.com/dberkerdem/SWE573_Term_Project/wiki/User-Scenarios,-Requirements-and-Elicitation-question-about-the-App.#elicitation-questions)
 * [Contextual Mockups](https://github.com/dberkerdem/SWE573_Term_Project/wiki/Contextual-Mockups)
+* [UML Diagrams](https://github.com/dberkerdem/SWE573_Term_Project/wiki/UML-Diagrams)
 * [Weekly Efforts](https://github.com/dberkerdem/SWE573_Term_Project/wiki/Weekly-Efforts)
 
 
