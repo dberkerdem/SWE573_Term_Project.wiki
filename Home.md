@@ -10,10 +10,10 @@ through contents. Moreover, users can browse through spaces or tags to discover 
 | [Release v0.9](https://github.com/dberkerdem/SWE573_Term_Project/releases/tag/v0.9)|
 | [Weekly Efforts](https://github.com/dberkerdem/SWE573_Term_Project/wiki/Weekly-Efforts)|
 | [Issues](https://github.com/dberkerdem/SWE573_Term_Project/issues)|
-| [Requirement Elicitation : Questions](https://github.com/dberkerdem/SWE573_Term_Project/wiki/User-Scenarios,-Requirements-and-Elicitation-question-about-the-App.#elicitation-questions)|
-| [Requirement Specifications](https://github.com/dberkerdem/SWE573_Term_Project/wiki/User-Scenarios,-Requirements-and-Elicitation-question-about-the-App.#requirements)|
+| [UML Diagrams](https://github.com/dberkerdem/SWE573_Term_Project/wiki/UML-Diagrams)|
 | [Terminology](https://github.com/dberkerdem/SWE573_Term_Project/wiki/User-Scenarios,-Requirements-and-Elicitation-question-about-the-App.#terminology)|
+| [Requirement Specifications](https://github.com/dberkerdem/SWE573_Term_Project/wiki/User-Scenarios,-Requirements-and-Elicitation-question-about-the-App.#requirements)|
+| [Requirement Elicitation : Questions](https://github.com/dberkerdem/SWE573_Term_Project/wiki/User-Scenarios,-Requirements-and-Elicitation-question-about-the-App.#elicitation-questions)|
 | [User Scenarios](https://github.com/dberkerdem/SWE573_Term_Project/wiki/User-Scenarios,-Requirements-and-Elicitation-question-about-the-App.#user-scenarios)|
 | [Contextual Mockups](https://github.com/dberkerdem/SWE573_Term_Project/wiki/Contextual-Mockups)|
-| [UML Diagrams](https://github.com/dberkerdem/SWE573_Term_Project/wiki/UML-Diagrams)|
 | [Fundamentals about Git and VCS](https://github.com/dberkerdem/SWE573_Term_Project/wiki/Research-on-W1-assignments)|
