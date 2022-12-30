@@ -117,7 +117,9 @@ Amy is working as an Data Scientist in a tech company that builds AI Product sol
 - The App should be deployed to a VM.
 - The App shall be hosted on AWS.
 - The App should be deployed using a continuous integration/continuous delivery (CI/CD) pipeline to streamline the development and deployment process.
-
+- The software should have docstrings.
+- The Docstrings should have written in Epytext format.
+- The code should be modular and scalable.
 
 # Elicitation Questions
 - Is this App going to web based or mobile app or both?
