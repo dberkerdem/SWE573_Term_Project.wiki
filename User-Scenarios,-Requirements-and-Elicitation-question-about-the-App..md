@@ -58,7 +58,7 @@ Amy is working as an Data Scientist in a tech company that builds AI Product sol
 - The System shall redirect the user to signup page with error message if registration attempt is invalid.
 - The System shall redirect the user to its Profile page if login attempt is valid.
 - The System shall redirect the user to signin page if login attempt is invalid. 
-- The System shall list the bLinks with a ascending order descending order of creation date of the user under its Profile page.
+- The System shall list the bLinks with a descending order of creation date of the user under its Profile page.
 - The System shall redirect the User to the according Tag page when clicked to the tag of the bLink.
 - The System shall redirect the User to the according Space page when clicked to the space of the bLink.
 - The System shall list latest created tags when a user access Tags page though navbar.
