@@ -1,5 +1,7 @@
 # LinkMe Wiki
 * [Home](https://github.com/dberkerdem/SWE573_Term_Project/wiki)
+  * [About LinkMe](https://github.com/dberkerdem/SWE573_Term_Project/wiki#about-linkme)
+  * [Final Deliverables](https://github.com/dberkerdem/SWE573_Term_Project/wiki#final-delivarables)
 * [Fundamentals about GIT and Wikidata](https://github.com/dberkerdem/SWE573_Term_Project/wiki/Research-on-W1-assignments)
   * [About GIT VSC](https://github.com/dberkerdem/SWE573_Term_Project/wiki/Research-on-W1-assignments#git-vcs)
   * [Wikidata](https://github.com/dberkerdem/SWE573_Term_Project/wiki/Research-on-W1-assignments#wikidata)
