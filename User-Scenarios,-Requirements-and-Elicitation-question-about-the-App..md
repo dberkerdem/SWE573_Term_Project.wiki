@@ -86,6 +86,11 @@ Amy is working as an Data Scientist in a tech company that builds AI Product sol
 - When a new bLink i created, the system should assign the owners' username to bLink.
 
 ### The bLink
+- The bLink should have a unique id.
+- The bLink should have a date of creation.
+- The bLink should have a owner username.
+- The bLink should have a link.
+- The bLink should have a caption.
 - The bLink should contain a preview of the link if it is valid.
 - The bLink preview should be consist of title, description and image.
 - The bLink should contain an embedded button in preview which redirects the user to the link.
