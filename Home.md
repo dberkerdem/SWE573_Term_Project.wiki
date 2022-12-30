@@ -6,7 +6,7 @@ through contents. Moreover, users can browse through spaces or tags to discover 
 # Final Delivarebles
 |Deliverable| 
 |-----------|
-| [Report]()|
+| [Final Report](https://github.com/dberkerdem/SWE573_Term_Project/blob/master/deliverables/Swe573%202022%20Final%20-%20Final%20Project%20-%20Da%C4%9Flar%20Berk%20Erdem.pdf)|
 | [Release v0.9](https://github.com/dberkerdem/SWE573_Term_Project/releases/tag/v0.9)|
 | [Weekly Efforts](https://github.com/dberkerdem/SWE573_Term_Project/wiki/Weekly-Efforts)|
 | [Issues](https://github.com/dberkerdem/SWE573_Term_Project/issues)|
