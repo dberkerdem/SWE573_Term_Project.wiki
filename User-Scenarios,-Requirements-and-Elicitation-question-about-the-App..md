@@ -1,9 +1,10 @@
 # About the App
 LinkMe is a web based note-taking and posting application. Users can accumulate information from different resources in order to organize it, tag it and share it with other people. Moreover, users users can browse through spaces or tags to discover contents in a specific area.
 # Terminology
-**bLink**: bLinkis the smallest part which contains subject and willing to share substance and created date. Moreover, it can include labels, comments, links.\
-**Label**: label means that keywords. Each bLink can contain more than 1 label.\
-**Subject**: subject is the main topic of the bLink. One bLink can have only one subject. \
+**bLink**: bLink is the smallest part which contains caption and willing to share substance and created date. Moreover, it can contain link, space and tags.\
+**Tag**: Tag is used to describe the content and help classify it for search and organization purposes.\
+**Link**: Link is a reference to a web page or other resource that is embedded in a document or web page.. \
+**Space**:  Spaceis a feature that allows users to create and join public or private groups centered around specific topics or interests. \
 **User**: User is who has an account on the system.
 # User Scenarios
 Amy is working as an Data Scientist in a tech company that builds AI Product solutions in computer vision. Amy frequently come across with usefull contents for his job while browsing through social media. Amy needs a notetaking space to keep these contents organized. Moreover, Amy wants to share these organized contents with her peers and would like to access her peers' content recommendations from one place.
