@@ -24,7 +24,17 @@ This page contains Weekly Efforts of the author.
 |9| Modularity is increased [ff02c8c](https://github.com/dberkerdem/SWE573_Term_Project/commit/ff02c8c2d488d1d77767738128336546df9b083c). | 6h|
 |9| Docker-compose updates for deployment [d7aa4c1](https://github.com/dberkerdem/SWE573_Term_Project/commit/d7aa4c1ec244ba79d3149044010fed7077dda731). |3h|
 |9| Deployment to [AWS](https://github.com/dberkerdem/SWE573_Term_Project/issues/38) . | 4h|
-|9| Unit tests are added [d1a45f9](https://github.com/dberkerdem/SWE573_Term_Project/commit/d1a45f9ddd53a6e34bc43fd4f27703ca25447a0a)i | 3h|
+|9| Unit tests are added [d1a45f9](https://github.com/dberkerdem/SWE573_Term_Project/commit/d1a45f9ddd53a6e34bc43fd4f27703ca25447a0a) | 3h|
+|10| No Effort :( | 0h|
+|11| Follow/Unfollow Feature [03c1bf0](https://github.com/dberkerdem/SWE573_Term_Project/commit/03c1bf0ef5c3180dc7a1ffd5ed62f8755b5103f6) | 1h|
+|11| Preview Post feature [f9462fb](https://github.com/dberkerdem/SWE573_Term_Project/commit/f9462fbeaf3ea10618b65b97a5d7e8e83e247b1b) | 3h|
+|11| Search feature for users [bc65704](https://github.com/dberkerdem/SWE573_Term_Project/commit/bc657048e02bdbdb91905f8cba0d4fd0377c4bb9) | 2h|
+|11| Profile Page Updates [134585f](https://github.com/dberkerdem/SWE573_Term_Project/commit/134585f9eeb9316929fa259afea9d17d2ee3eb00)i | 1h|
+|11| Implementation of Tags [2e84b57](https://github.com/dberkerdem/SWE573_Term_Project/commit/2e84b57c1e56ec4cdef5b7cb483612fdb187466f) | 3h|
+|11| Implementation of Spaces [710ac59](https://github.com/dberkerdem/SWE573_Term_Project/commit/710ac5927fbcc9ffb03f24374e862f49f3c9fdc2) | 3h|
+|11| Creating Feed Page [fd6f258](https://github.com/dberkerdem/SWE573_Term_Project/commit/fd6f25897bc6b4a9751665039031e4c0744ce4a9) | 1h|
+|11| Frontend Updates [0908440](https://github.com/dberkerdem/SWE573_Term_Project/commit/0908440ab084d2de3a48c6f9485c7d7fcb7c2d05)| 1h|
+|12| Final Delivarables | 6h|
 
 
 
