@@ -68,11 +68,11 @@ Amy is working as an Data Scientist in a tech company that builds AI Product sol
 - When user enters a tag in tags page serach, the System shall list all related content available.
 - When user enters a space in spaces page search, the System shall list all related content available.
 - When a user creates a spaces, the System shall check whether the space name already exist.
-- When a user attepts to create a space that space name is already exist, the System shall warn the user.
-- When a user attepts to create a space that space name is already exist, the System shall redirect the user to the according spaces' page.
+- When a user attempts to create a space that space name is already exist, the System shall warn the user.
+- When a user attempts to create a space that space name is already exist, the System shall redirect the user to the according spaces' page.
 - When a user creates a tag, the System shall check whether the tag name already exist.
-- When a user attepts to create a tag that tag name is already exist, the System shall warn the user.
-- When a user attepts to create a tag that tag name is already exist, the System shall redirect the user to the according tags' page.
+- When a user attempts to create a tag that tag name is already exist, the System shall warn the user.
+- When a user attempts to create a tag that tag name is already exist, the System shall redirect the user to the according tags' page.
 - When a new user registers, the system should create a Profile for user.
 - When a new user registers, the system should assign a default profile picture to users' Profile.
 - When a new user registers, the system should assign a default background picture to users' Profile.
@@ -81,9 +81,9 @@ Amy is working as an Data Scientist in a tech company that builds AI Product sol
 - When a new user registers, the system should assign a joined at date to users' Profile.
 - When a new user registers, the system should assign an empty list of followers to users' Profile.
 - When a new user registers, the system should assign an empty list of followings to users' Profile.
-- When a new bLink i created, the system should assign an unique id to bLink.
-- When a new bLink i created, the system should assign the date of creation to bLink.
-- When a new bLink i created, the system should assign the owners' username to bLink.
+- When a new bLink is created, the system should assign an unique id to bLink.
+- When a new bLink is created, the system should assign the date of creation to bLink.
+- When a new bLink is created, the system should assign the owners' username to bLink.
 
 ### The bLink
 - The bLink should have a unique id.
